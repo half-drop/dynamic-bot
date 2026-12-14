@@ -57,7 +57,7 @@ internal fun Layout.drawDynamicContent(
         minFontSize = fontSizeRange.min,
         maxFontSize = fontSizeRange.max,
         fontSizeStep = FONT_SIZE_STEP.dp,
-        intrinsicAlignment = Alignment.JUSTIFY,
+        intrinsicAlignment = Alignment.LEFT,
         modifier = Modifier().margin(bottom = bottomSpacing).fillMaxWidth(),
     ) { fontSize ->
         buildDynamicContentParagraph(contentParts, config, fontSize)
